@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  font-size: 25px;
+  font-family: fantasy;
+  color: blueviolet;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 180px;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: aqua;
+}
+
+.main-panel {
+  display: flex;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+
+.static-panel {
+  width: 10vw;
+  text-align: center;
+  background-color: blueviolet;
+}
+
+.static-panel * {
+  position: sticky;
+  top: 1.5rem;
+}
+
+.main-content {
+  width: 88vw;
+}
+
+.nav-button {
+  margin-bottom: 1rem;
+  background-color: deeppink;
+  border-color: blue;
+  border-radius: 0.5rem;
+  padding: 5px;
+  width: 90%;
+}
+
+.nav-button:active {
+  color: crimson;
+}
+
+.nav-button:hover {
+  background-color: aqua;
+}
+
+.nav-button.active {
+  color: blue;
+}
+
+table {
+  text-align: center;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+td, th {
+  border: 5px solid blueviolet;
+  padding: 5px;
+}
+
+tr:nth-child(odd) {
+  background-color: deeppink;
+}
+
+tr:nth-child(even) {
+  background-color: red;
+}
+
+::selection {
+  background-color: fuchsia;
+}
+
+li {
+  display: flex;
+  font-size: 2rem;
+  text-indent: 10px;
+}
+
+li::before {
+  content: url("http://localhost:3000/images/octopus.svg");
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  border-width: 5mm 25mm;
+  border-style: ridge;
+  border-color: blueviolet;
+  border-bottom-left-radius: 15mm;
+  border-bottom-right-radius: 15mm;
+  margin-left: -2vw;
+  height: 180px;
+  text-align: center;
+  background-color: aqua;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin: 25px 0px;
+  display: inline-block;
+}
+
+h2:hover::after {
+  content: "#";
+}
+
+.main-content img {
+  height: 700px;
+  width: 700px;
+  margin: 5px;
+  border: 5mm ridge blueviolet;
+}
+
+@keyframes rotation {
+  from, to {
+      transform: rotate(0deg);
+  }
+  50% {
+      transform: rotate(360deg);
+  }
+}
+
+@keyframes resizing {
+  from, to {
+      height: 120px;
+      width: 120px;
+  }
+  50% {
+      height: 60px;
+      width: 60px;
+  }
+}
+
+@keyframes lifting {
+  from, 50%, to {
+      top: 55vh;
+  }
+  25% {
+      top: 80vh;
+  }
+  75% {
+      top: 30vh;
+  }
+}
+
+@keyframes shifting {
+  from, 50%, to {
+      left: 2vw;
+  }
+  25% {
+      left: 1vw;
+  }
+  75% {
+      left: 3vw;
+  }
+}
+
+.static-panel img {
+  height: 120px;
+  width: 120px;
+  position: fixed;
+  top: 55vh;
+  left: 2vw;
+  animation: 
+      rotation 10s infinite normal linear, 
+      resizing 3s infinite normal linear, 
+      lifting 7s infinite normal linear,
+      shifting 5s infinite normal linear;
+}
+
+.static-panel img:hover {
+  animation: none;
+}
+
+p {
+  text-indent: 1rem;
+}

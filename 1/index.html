@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="ВКР">
+        <meta name="keywords" content="Детектор, дорожные знаки, визуальные языковые модели, VLM, detection, road signs">
+        <meta name="author" content="Daria Medvedeva">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Детектор дорожных знаков</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="flex_box">
+            <div class="static_panel">
+                <div>
+                    <a href="#introduction"><button>Введение</button></a>
+                    <a href="#description"><button>Описание</button></a>
+                    <a href="#conclusion"><button>Заключение</button></a>
+                </div>
+    
+                <div>
+                    <img src="octopus.svg" alt="">
+                </div>
+            </div>
+    
+            <div class="main_panel">
+                <div class="header">
+                    <h1>
+                        Разработка детектора дорожных знаков с использованием визуальных языковых моделей
+                    </h1>
+                </div>
+        
+                <div id="introduction">
+                    <h2>
+                        Введение
+                    </h2>
+    
+                    <p>
+                        <span>
+                            Использование визуальных языковых моделей (VLM) — это современный подход для детекции дорожных знаков.
+                        </span>
+                        <span>
+                            Вместо традиционных детекторов, которые предсказывают bounding boxes "вслепую", мы используем VLM для осмысленного анализа сцены.
+                        </span>
+                        <span>
+                            Модель понимает контекст и описывает его текстом, из которого мы затем извлекаем информацию о знаках.
+                        </span>
+                    </p>
+        
+                    <p>
+                        <span>
+                            Этот подход открывает путь к созданию более "интеллектуальных" и робастных систем детекции, которые понимают сцену, а не просто предсказывают боксы.
+                        </span>
+                        <span>
+                            Хотя задача сопряжена с вызовами скорости и точности локализации, это перспективное направление на стыке компьютерного зрения и 
+                            обработки естественного языка.
+                        </span>
+                    </p>
+                </div>
+    
+                <div id="description">
+                    <h2>
+                        Описание
+                    </h2>
+    
+                    <p>
+                        <span>
+                            <b>VLM (Vision-Language Model) </b>— это тип искусственного интеллекта, который понимает и связывает информацию из двух модальностей: 
+                            зрения (визуальные данные) и языка (текст).
+                        </span>
+                    </p>
+    
+                    <p>
+                        <span>
+                            Проще говоря, это модель, которая "видит" изображения или видео и "понимает" их содержание на уровне, достаточном для осмысленного общения с 
+                            человеком на естественном языке.
+                        </span>
+                    </p>
+    
+                    <p>
+                        <span>
+                            Если большие языковые модели (LLM), такие как GPT, работают только с текстом, то VLM — это "LLM с глазами и способностью к рассуждению" о том, 
+                            что она видит.
+                        </span>
+                    </p>
+
+                    <div>
+                        <h2>
+                            Визуальные языковые модели (VLM)
+                        </h2>
+                        <ul>
+                            <li>PaliGemma2</li>
+                            <li>Florence2</li>
+                            <li>moondream2</li>
+                            <li>Qwen</li>
+                        </ul>
+                    </div>
+            
+                    <div>
+                        <h2>
+                            Характеристики перечисленных VLM
+                        </h2>
+            
+                        <table>
+                            <tr>
+                                <th></th>
+                                <th>PaliGemma2</th>
+                                <th>Florence2</th>
+                                <th>moondream2</th>
+                                <th>Qwen</th>
+                            </tr>
+                            <tr>
+                                <th>ID модели на HF</th>
+                                <td>google/paligemma2-3b-mix-224</td>
+                                <td>microsoft/Florence-2-base</td>
+                                <td>vikhyatk/moondream2</td>
+                                <td>Qwen/Qwen2.5-VL-3B-Instruct</td>
+                            </tr>
+                            <tr>
+                                <th>Параметры</th>
+                                <td>3B</td>
+                                <td>0.2B</td>
+                                <td>2B</td>
+                                <td>4B</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+        
+                <div>
+                    <h2 id="conclusion">
+                        Заключение
+                    </h2>
+    
+                    <p>
+                        <span>
+                            <b>VLM</b> — это ключевой шаг на пути к созданию по-настоящему разумных ИИ-систем, которые воспринимают мир так же многогранно, 
+                            как и человек: через зрение, слух (есть и аудио-языковые модели) и язык.
+                        </span>
+                        <span>
+                            Они открывают огромные возможности в робототехнике, помощи слабовидящим, образовании, автоматизации бизнес-процессов и создании более 
+                            продвинутых цифровых помощников.
+                        </span>
+                    </p>
+    
+                    <h2>
+                        Пример работы Paligemma2
+                    </h2>
+    
+                    <div>
+                        <img src="input.png" alt="road sign image">
+                        <img src="example.png" alt="Paligemma2 example">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
